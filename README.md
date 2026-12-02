@@ -1,6 +1,9 @@
+## Live demo
+
+[Open SnapClass on Streamlit](https://ai-attendence-hysqsubfytoy5ytemdmxsx.streamlit.app/)
 
 ## Deploy on Streamlit Community Cloud
-Sign into https://share.streamlit.io/ with GitHub, create an app using Reaper-ftw/ai-attendence, branch main, and main file app.py. Authorize access to this private repository. No environment secrets are needed. Python 3.12 is a suitable choice if offered.
+Sign into https://share.streamlit.io/ with GitHub, create an app using Reaper-ftw/ai-attendence, branch main, and main file app.py. No environment secrets are needed. Python 3.12 is a suitable choice if offered.
 
 ## Optional local run
 pip install -r requirements.txt
