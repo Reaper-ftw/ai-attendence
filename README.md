@@ -1,6 +1,3 @@
-# SnapClass Demo — AI-assisted attendance workflow
-
-A self-contained educational Streamlit prototype inspired by [the original SnapClass project](https://github.com/shradha-khapra/ai-attendance-project-app) referenced in the supplied project PDF. This is a separately written, AI-assisted simplified implementation, not the original code. It demonstrates two real SVM classifiers trained on generated numeric vectors representing mock face/voice features, not real biometric recognition. Only fictional student IDs are used.
 
 ## Deploy on Streamlit Community Cloud
 Sign into https://share.streamlit.io/ with GitHub, create an app using Reaper-ftw/ai-attendence, branch main, and main file app.py. Authorize access to this private repository. No environment secrets are needed. Python 3.12 is a suitable choice if offered.
